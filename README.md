@@ -234,16 +234,3 @@ source/wix.py         WiX source / uninstall cleanup 생성
 source/build.py       build / artifact lifecycle
 source/toolchain.py   local WiX ownership
 ```
-
-`resource/web/module.js`는 공통 DOM/Fragment runtime이며 앱별 정책을 넣지 않습니다.
-
-## 유지보수 원칙
-
-- Windows 전용 계약을 내부에서 반복 검사하지 않습니다.
-- Web UI와 Python 사이에서 우리 코드가 보장하는 타입을 중복 검증하지 않습니다.
-- config, settings, filesystem, PE, metadata JSON, 수동 UUID처럼 실제 외부 경계는 검증합니다.
-- `TARGET_DIR`, `.installer_build`, `.installer_tools`는 canonical path로 사용하며 사용하지 않는 path override를 만들지 않습니다.
-- packaging metadata는 `target/` root JSON의 schema identifier로 판별하며 별도 metadata 디렉터리나 filename mapping을 두지 않습니다.
-- non-advertised shortcut은 payload file component와 분리하고 HKCU registry KeyPath를 가진 전용 component에서 생성합니다.
-- 분석 결과는 Build에서 재사용하지 않습니다. Build는 시작 시 현재 `target/`과 metadata를 다시 분석합니다.
-- build operation을 수락한 순간부터 preparation과 실제 WiX build가 끝날 때까지 하나의 build attempt로 취급합니다.
