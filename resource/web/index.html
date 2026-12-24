@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSI Forge</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="plan">
+  <main class="app-shell">
+    <header class="hero">
+      <div class="hero-copy-block">
+        <p class="eyebrow">MSI FORGE</p>
+        <div class="hero-title-row">
+          <h1>MSI Forge</h1>
+          <span class="hero-separator">&middot;</span>
+          <p class="hero-copy">target을 분석해 하나의 WiX MSI를 생성합니다.</p>
+        </div>
+      </div>
+      <div class="hero-badge">MSI ONLY</div>
+    </header>
+
+    <fragment rid="workspace"></fragment>
+
+    <footer class="app-footer">
+      <fragment rid="page-actions"></fragment>
+      <nav class="page-indicator" aria-label="MSI Forge 페이지">
+        <button id="page-plan" class="page-dot" type="button" aria-label="패키지 계획" title="패키지 계획"></button>
+        <button id="page-build" class="page-dot" type="button" aria-label="빌드 출력" title="빌드 출력"></button>
+      </nav>
+      <button id="close-button" class="button ghost" type="button">닫기</button>
+    </footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

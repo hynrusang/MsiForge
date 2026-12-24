@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl">
+  <String Id="BuilderDowngradeError" Overridable="yes" Value="A newer version of [ProductName] is already installed." />
+  <String Id="BuilderCommonFiles" Overridable="yes" Value="Common files" />
+  <String Id="BuilderFeatureDescription" Overridable="yes" Value="Installs this application." />
+</WixLocalization>

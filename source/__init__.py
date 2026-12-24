@@ -1,0 +1,1 @@
+"""MSI Forge source package."""

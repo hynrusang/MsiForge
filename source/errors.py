@@ -1,0 +1,2 @@
+class BuildFailure(RuntimeError):
+    pass

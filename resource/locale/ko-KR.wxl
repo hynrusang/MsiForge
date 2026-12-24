@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ko-KR">
+  <String Id="BuilderDowngradeError" Value="더 높은 버전의 [ProductName]이 이미 설치되어 있습니다." />
+  <String Id="BuilderCommonFiles" Value="공통 파일" />
+  <String Id="BuilderFeatureDescription" Value="이 프로그램을 설치합니다." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] 설치 / 업데이트" />
+  <String Id="WelcomeDlgDescription" Value="[ProductName]을 설치하거나 최신 버전으로 업데이트합니다. 계속하려면 다음을 클릭하십시오." />
+</WixLocalization>

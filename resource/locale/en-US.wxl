@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="en-US">
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] Setup / Update" />
+  <String Id="WelcomeDlgDescription" Value="Install [ProductName] or update an existing installation. Click Next to continue." />
+</WixLocalization>

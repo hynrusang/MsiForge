@@ -1,0 +1,30 @@
+{
+  "app": {
+    "name": "MSI Forge"
+  },
+  "package": {
+    "name": "Your Package Here",
+    "version": "1.0.1.0",
+    "publisher": "Your Company"
+  },
+  "paths": {
+    "install_path": "Your Package Identity Here",
+    "output": "build"
+  },
+  "shortcuts": {
+    "desktop": true,
+    "start_menu": true
+  },
+  "installer": {
+    "culture": "en-US"
+  },
+  "ui": {
+    "window": {
+      "width": 1120,
+      "height": 840,
+      "min_width": 900,
+      "min_height": 700,
+      "background_color": "#0f172a"
+    }
+  }
+}
